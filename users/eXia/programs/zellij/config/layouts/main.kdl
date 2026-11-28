@@ -37,13 +37,13 @@ layout {
 
   tab name="ssh" {
     pane command="ssh" {
-      args="redwood"
+      args "redwood"
     }
   }
  
   tab name="nix repl" cwd="~/NixOS" {
     pane command="nix" {
-      args="repl"
+      args "repl"
     }
   }
 
