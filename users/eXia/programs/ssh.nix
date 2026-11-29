@@ -20,7 +20,7 @@
           IdentitiesOnly yes
 
         Host redwood
-          HostName 192.168.0.105
+          HostName 10.10.0.7
           User eXia
           IdentityFile ~/.ssh/maple-yubikey-pgp.pub
 
