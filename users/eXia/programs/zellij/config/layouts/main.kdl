@@ -16,7 +16,7 @@ layout {
     }
   }
 
-  tab name="NixOS | cli" {
+  tab name="NixOS | cli" cwd="~/NixOS" {
     pane {
     }
   }
