@@ -20,11 +20,12 @@
     ../../common/hardware/rgb.nix
     ../../common/hardware/vial-keyboards.nix
 
-    # Core system components
-    ../../modules/system
+    # NixOS modules
+    ../../modules
 
     # Users
     ../../users/eXia
+    ../../users/eXia/gui
 
     # Utilities
     ../../modules/utilities

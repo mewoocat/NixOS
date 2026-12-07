@@ -1,4 +1,3 @@
-
 # What is this even doing?  If the session isn't interactive don't run anything else here in order prevent anything outputing to stdout
 # If not running interactively, don't do anything
 [[ $- != *i* ]] && return
@@ -18,7 +17,6 @@ SELECT="if [ \$? = 0 ]; then echo \"${SMILEY}\"; else echo \"${FROWNY}\"; fi"
 PS1="\n${RESET}${YELLOW}\u${RED}@${YELLOW}\h${NORMAL} [\T] \W \`${SELECT}\` ${YELLOW}>${NORMAL} "
 #######################
 
-
 # Aliases
 ########################################################################################################
 alias vi='nvim'
@@ -36,10 +34,8 @@ export EDITOR='nvim'
 # Fix for gsettings no schema
 #export GSETTINGS_SCHEMA_DIR=${pkgs.gnome.nixos-gsettings-overrides}/share/gsettings-schemas/nixos-gsettings-overrides/glib-2.0/schemas/;
 
-eval "$(zoxide init bash)"
-
 if [[ -f ~/startup.sh ]]; then
-~/startup.sh
+	~/startup.sh
 fi
 
 # Set terminal with wallust colors

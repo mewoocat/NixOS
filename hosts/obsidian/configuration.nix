@@ -20,12 +20,12 @@
     ../../common/hardware/vial-keyboards.nix
     ../../common/hardware/nvidia.nix
 
-    # Core system components
-    ../../modules/system
+    # NixOS modules
+    ../../modules
 
     # User
     ../../users/eXia
-    #../../users/iris
+    ../../users/eXia/gui
 
     # Other
     ../../modules/utilities

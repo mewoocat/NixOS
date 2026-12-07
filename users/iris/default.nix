@@ -3,14 +3,19 @@
   pkgs,
   ...
 }: {
-
   imports = [
   ];
 
   # Define a user account. Don't forget to set a password with ‘passwd’.
-  users.users.iris= {
+  users.users.iris = {
     isNormalUser = true;
-    extraGroups = ["wheel" "video" "networkmanager" "docker" "vboxusers" "cdrom"]; # Enable ‘sudo’ for the user.
+    extraGroups = [
+      "wheel"
+      "video"
+      "networkmanager"
+      "vboxusers"
+      "cdrom"
+    ];
     packages = with pkgs; [
       firefox
       vesktop
@@ -18,7 +23,8 @@
       prismlauncher
       spotify
       ungoogled-chromium
-      freerdp xrdp
+      freerdp
+      xrdp
       #globalprotect-openconnect
       onlyoffice-desktopeditors
 
@@ -27,11 +33,10 @@
   };
 
   #services.globalprotect.enable = true;
-  
+
   # !! WARNING !! The nixpkgs.config option is of type attribute set which cannot merge lists
   # Therefore, only define the permittedInsecurePackages in one place (i.e. here)
   nixpkgs.config.permittedInsecurePackages = [
     #"qtwebengine-5.15.19" # For globalprotect-openconnect
   ];
-
 }

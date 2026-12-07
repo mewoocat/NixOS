@@ -73,9 +73,9 @@
     "type": "github",
     "owner": "mewoocat",
     "repo": "LeafShell",
-    "rev": "81c2fe94e9c3e2333c6a4571317eab8da1923918",
-    "narHash": "sha256-DcBcCy9I5/j9kIWhM5Wme+6s5Kd3grhS3UmAF2pFoLc=",
-    "lastModified": 1796446203
+    "rev": "6606f4464035b04eef29bfc5a33709bcba509067",
+    "narHash": "sha256-/q/eiwJEsdsYyX9DI4ZDj6Svfg742GI7+3CjC2pSaSc=",
+    "lastModified": 1796504298
   },
   "matugen": {
     "type": "github",

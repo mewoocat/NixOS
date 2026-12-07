@@ -12,8 +12,8 @@
     ../../common/hardware/vial-keyboards.nix
     ../../common/hardware/nvidia.nix
 
-    # Core system components
-    ../../modules/system
+    # NixOS modules
+    ../../modules
 
     # User
     ../../users/iris
@@ -99,7 +99,6 @@
       "wheel"
       "video"
       "networkmanager"
-      "docker"
     ];
     hashedPassword = "$y$j9T$Pb8ERrwDCIQE4HqB15PA60$ykb7An0BUxkXmQjWTYUPsqdhwaOvDmLnZTkbIL0bLU7";
     # Set ssh public keys

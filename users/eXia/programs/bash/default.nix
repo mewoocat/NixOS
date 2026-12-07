@@ -3,10 +3,13 @@
   pkgs,
   lib,
   ...
-}: let 
+}: let
   username = "eXia";
-in
-{
+in {
+  users.users.eXia.packages = with pkgs; [
+    eza # ls replacement
+  ];
+
   hjem.users.${username} = {
     enable = true;
     files = {
