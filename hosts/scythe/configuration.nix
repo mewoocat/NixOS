@@ -27,9 +27,7 @@
     ../../users/eXia
     ../../users/eXia/gui
 
-    # Utilities
-    ../../modules/utilities
-
+    ../../common/utilities
     ../../common/general.nix
   ];
 

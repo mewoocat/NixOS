@@ -7,7 +7,6 @@
     # Hardware
     ./hardware-configuration.nix
     ../../common/hardware/bluetooth.nix
-    ../../common/hardware/ios.nix
     ../../common/hardware/rgb.nix
     ../../common/hardware/vial-keyboards.nix
     ../../common/hardware/nvidia.nix
@@ -19,8 +18,8 @@
     ../../users/iris
 
     # Other
-    ../../modules/utilities
-    ../../modules/utilities/virtualization.nix
+    ../../common/utilities
+    ../../common/utilities/virtualization.nix
     ../../common/gaming/game.nix
     ../../common/general.nix
   ];

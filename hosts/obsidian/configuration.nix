@@ -28,9 +28,9 @@
     ../../users/eXia/gui
 
     # Other
-    ../../modules/utilities
     ../../common/gaming/game.nix
     ../../common/general.nix
+    ../../common/utilities
     #./zfs.nix
   ];
 
