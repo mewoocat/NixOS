@@ -57,25 +57,32 @@
     "type": "github",
     "owner": "schembriaiden",
     "repo": "helium-browser-nix-flake",
-    "rev": "4c3bc1540f3b8974194d95809b235af6ff540bfd",
-    "narHash": "sha256-cdBdte2louIvdYwL0VC+vDIcvOmC3GqbhcRYLMZcras=",
-    "lastModified": 1796289682
+    "rev": "7f83f596613003e1ab4c2d5e9fda4dbf1de7ed2b",
+    "narHash": "sha256-CD0mapqB8+KV09PjqG447+4SVVroYr42o04B1sIIm14=",
+    "lastModified": 1796983410,
+    "public": true
   },
   "hjem": {
     "type": "github",
     "owner": "feel-co",
     "repo": "hjem",
-    "rev": "ac916fbd74489f393eace13ad36e46c780cee273",
-    "narHash": "sha256-3baDGAqh9WHnXmWUvf/lAuwhY0+yIeNYvGhOcfUg7cw=",
-    "lastModified": 1796127263
+    "rev": "1b32026163d76a9a4c7825aaf0f1a350babb21d3",
+    "narHash": "sha256-Mg1C5oy6BBuDm9rPtVSLp0MtwaAvqhRV6kK5SMXQ1MU=",
+    "lastModified": 1796609731,
+    "public": true
   },
   "leaf": {
     "type": "github",
     "owner": "mewoocat",
     "repo": "LeafShell",
-    "rev": "6606f4464035b04eef29bfc5a33709bcba509067",
-    "narHash": "sha256-/q/eiwJEsdsYyX9DI4ZDj6Svfg742GI7+3CjC2pSaSc=",
-    "lastModified": 1796504298
+    "rev": "f0dee87861f02bf30c0bdb2ad9704aeb6ca83a35",
+    "narHash": "sha256-cxO2cvZqCvCoOhx7T7hCZx4KTgGQkyuBvIA5926nzKs=",
+    "lastModified": 1796966843,
+    "archive": {
+      "hash": "sha256-XmPTQaKYEWiCneTjMw/esmx6go7IYOTImn4dtKcMnz4=",
+      "outHash": "sha256-lQbvIKlzoJ6fh4in2CJ7kWu76GlF5B8gwZI0uXo3YFY="
+    },
+    "public": true
   },
   "matugen": {
     "type": "github",
@@ -113,17 +120,19 @@
     "type": "github",
     "owner": "Infinidoge",
     "repo": "nix-minecraft",
-    "rev": "fcb84e73ad9601b13be72a1f0c47b72306b6de29",
-    "narHash": "sha256-uW+OtV7QOlT3lmf2Xz5+PHOG1kE0CfBT8w1fg8rACSI=",
-    "lastModified": 1796345251
+    "rev": "0a180b95c03cb7d00129cd553a20e40eb0468663",
+    "narHash": "sha256-To6q13BgKd+gaqgvA7wIfqDdT4SLa9mHpbeyT1y08fo=",
+    "lastModified": 1796911621,
+    "public": true
   },
   "nixpkgs": {
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-    "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
-    "lastModified": 1796087880
+    "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+    "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+    "lastModified": 1796840808,
+    "public": true
   },
   "nvim-nvf": {
     "type": "github",

@@ -20,11 +20,16 @@
           IdentitiesOnly yes
 
         Host redwood
+          HostName 192.168.0.105
+          User eXia
+          IdentityFile ~/.ssh/maple-yubikey-pgp.pub
+
+        Host redwood-wg
           HostName 10.10.0.7
           User eXia
           IdentityFile ~/.ssh/maple-yubikey-pgp.pub
 
-        Host redwood_initrd
+        Host redwood-initrd
           HostName 192.168.0.105
           Port 2222
           User root

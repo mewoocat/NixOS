@@ -314,6 +314,14 @@
           url = "https://cdn.modrinth.com/data/lVP9aUaY/versions/spCxxTX2/timcore-fabric-1.8.4-1.36.1.jar";
           sha256 = "sha256-BgAGjxKZRurmM/dcspuId0sMIOSvqY4OO9B00mq8CcE=";
         };
+        fabricTPA = pkgs.fetchurl {
+          url = "https://cdn.modrinth.com/data/TAdyhqFf/versions/9kIZqPlu/FabricTPA-1.3.1.jar";
+          sha256 = "sha256-ppfIZ+cg1yunE6AYw9sfhvht51PXmk5zvjvpDe9pmIw=";
+        };
+        luckyPerms = pkgs.fetchurl {
+          url = "https://cdn.modrinth.com/data/Vebnzrzj/versions/l47d4ZWk/LuckPerms-Fabric-5.4.140.jar";
+          sha256 = "sha256-PhfUkPh3YcF0R49ohgNnYQpHP/XCqanarWCHc78Ogbw=";
+        };
       in {
         enable = true;
         autoStart = true;
@@ -323,7 +331,7 @@
           server-port = 25567; # default
           difficulty = 2; # normal
           gamemode = 0; # survival
-          cheats = true;
+          cheats = true; # for keep inventory, etc.
           max-players = 10;
           motd = "cobble cobble";
           white-list = true;
@@ -348,12 +356,15 @@
           #loaderVersion = "";
           #jre_headless = pkgs.openjdk...;
         };
-        symlinks = {
-          mods = pkgs.linkFarmFromDrvs "mods" [
+
+        files = let
+          mods = [
             fabricApi
+            fabricTPA # Adds tpa, ... commands
             terralith
             lithostitched
-            teletransportationAcceptTPA
+            #teletransportationAcceptTPA # unused?
+            #luckyPerms # Allows for permission tuning, useful for giving tp command to non op users (see https://luckperms.net/wiki/Usage)
 
             # Cobblemon
             cobblemon
@@ -381,6 +392,57 @@
             cobblemonCaptureXP
             cobbleTimCore
           ];
+          modfiles = builtins.listToAttrs (builtins.map (mod: {
+              name = "mods/" + mod.name; # behaves as a path too (:
+              value = mod;
+            })
+            mods);
+        in
+          # copies each derivation's output to `dataDir`
+          {
+            # ...
+          }
+          // modfiles;
+
+        # each attr produces a folder of the same name in `dataDir`
+        symlinks = {
+          /*
+          # The `linkFarmFromDrvs` function combines the list of derivations into a folder of all the realized derivation output contents
+          mods = pkgs.linkFarmFromDrvs "mods" [
+            fabricApi
+            fabricTPA # Adds tpa, ... commands
+            terralith
+            lithostitched
+            #teletransportationAcceptTPA # unused?
+            #luckyPerms # Allows for permission tuning, useful for giving tp command to non op users (see https://luckperms.net/wiki/Usage)
+
+            # Cobblemon
+            cobblemon
+            cobblemonAdditions
+            cobbleDollars
+            radicalCobblemonTrainers
+            forgeConfigAPIPort
+            radicalCobblemonTrainersAPI
+            architecturyAPI
+            radGyms
+
+            cobblemonPokeNav
+            cobblemonBattleMusic
+            cobblemonIntros
+            cobblemonLegendaryMonuments-8_1
+            #cobblemonLegendaryMonuments-8_2
+            accessories
+            chipped
+            resourcefulLib
+            athena
+            cobblemonMegaShowdown
+            owo-lib
+            inmis
+            clothConfigAPI
+            cobblemonCaptureXP
+            cobbleTimCore
+          ];
+          */
         };
       };
     };
