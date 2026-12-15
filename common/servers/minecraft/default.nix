@@ -364,7 +364,7 @@
             terralith
             lithostitched
             #teletransportationAcceptTPA # unused?
-            #luckyPerms # Allows for permission tuning, useful for giving tp command to non op users (see https://luckperms.net/wiki/Usage)
+            luckyPerms # Allows for permission tuning, useful for giving tp command to non op users (see https://luckperms.net/wiki/Usage)
 
             # Cobblemon
             cobblemon
@@ -406,43 +406,11 @@
 
         # each attr produces a folder of the same name in `dataDir`
         symlinks = {
-          /*
           # The `linkFarmFromDrvs` function combines the list of derivations into a folder of all the realized derivation output contents
+          # NOTE: Not using anymore due to some mods (i.e. lucky perms) want to write in the mods/ dir smh...
           mods = pkgs.linkFarmFromDrvs "mods" [
-            fabricApi
-            fabricTPA # Adds tpa, ... commands
-            terralith
-            lithostitched
-            #teletransportationAcceptTPA # unused?
-            #luckyPerms # Allows for permission tuning, useful for giving tp command to non op users (see https://luckperms.net/wiki/Usage)
-
-            # Cobblemon
-            cobblemon
-            cobblemonAdditions
-            cobbleDollars
-            radicalCobblemonTrainers
-            forgeConfigAPIPort
-            radicalCobblemonTrainersAPI
-            architecturyAPI
-            radGyms
-
-            cobblemonPokeNav
-            cobblemonBattleMusic
-            cobblemonIntros
-            cobblemonLegendaryMonuments-8_1
-            #cobblemonLegendaryMonuments-8_2
-            accessories
-            chipped
-            resourcefulLib
-            athena
-            cobblemonMegaShowdown
-            owo-lib
-            inmis
-            clothConfigAPI
-            cobblemonCaptureXP
-            cobbleTimCore
+            # ...
           ];
-          */
         };
       };
     };
