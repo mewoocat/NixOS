@@ -12,6 +12,9 @@
   services.minecraft-server.openFirewall = true;
   services.minecraft-server.dataDir = "/var/lib/minecraft";
   */
+  networking.firewall.allowedTCPPorts = [
+    25575 # rcon connections for ServerC
+  ];
 
   # Config using nix-minecraft flake
   # https://github.com/Infinidoge/nix-minecraft
@@ -318,9 +321,14 @@
           url = "https://cdn.modrinth.com/data/TAdyhqFf/versions/9kIZqPlu/FabricTPA-1.3.1.jar";
           sha256 = "sha256-ppfIZ+cg1yunE6AYw9sfhvht51PXmk5zvjvpDe9pmIw=";
         };
+        # Usage: https://luckperms.net/wiki/Usage
         luckyPerms = pkgs.fetchurl {
           url = "https://cdn.modrinth.com/data/Vebnzrzj/versions/l47d4ZWk/LuckPerms-Fabric-5.4.140.jar";
           sha256 = "sha256-PhfUkPh3YcF0R49ohgNnYQpHP/XCqanarWCHc78Ogbw=";
+        };
+        vanillaPermissions = pkgs.fetchurl {
+          url = "https://cdn.modrinth.com/data/fdZkP5Bb/versions/kxyMZijw/vanilla-permissions-0.4.0%2B1.21.1.jar";
+          sha256 = "sha256-jc068m3gCfp46mN6fun+zWQ5fA1dh2OFzCxM5ons5gY=";
         };
       in {
         enable = true;
@@ -335,7 +343,13 @@
           max-players = 10;
           motd = "cobble cobble";
           white-list = true;
-          enable-rcon = false;
+
+          # Remote Console (RCON) Allows for access to server console
+          # Use `mcrcon` or other RCON client ... `rcon -P 25575 -p 1234 -H 192.168.0.105` to access a live console
+          # WARNING!! Certain commands appear to not return output over RCON (i.e. `lp` primarily)
+          enable-rcon = true;
+          "rcon.password" = "1234";
+          "rcon.port" = 25575;
         };
         whitelist = {
           jadeybear07 = "4819b83c-7389-47d9-b42d-8de15c9b29cf";
@@ -357,6 +371,9 @@
           #jre_headless = pkgs.openjdk...;
         };
 
+        # TODO: Maybe look into `collectFilesAt` lib function provided by nix-minecraft to generate the attr set of all the nested files in
+        #       the format that these `files` / `sysmlinks` options expect
+
         files = let
           mods = [
             fabricApi
@@ -364,7 +381,14 @@
             terralith
             lithostitched
             #teletransportationAcceptTPA # unused?
-            luckyPerms # Allows for permission tuning, useful for giving tp command to non op users (see https://luckperms.net/wiki/Usage)
+
+            # Permission setup
+            #
+            # LuckPerms Allows for permission tuning, useful for giving tp command to non op users.  Use the `lp` command (see https://luckperms.net/wiki/Usage)
+            # For giving tp access to non operators, the following permissions set to true for the user: `minecraft.command.teleport`, `minecraft.command.tp` (for the alias), and `minecraft.selector`
+            # if using Xaero's Map Mod to teleport.  Xaero's Map Mod uses the `@s` selector in the vanilla teleport command by default, so this permission is needed for non operators.
+            luckyPerms
+            vanillaPermissions # Allows for a permission mod (like LuckPerms) to permit access to vanilla server operator command to regular players (useful for giving tp command)
 
             # Cobblemon
             cobblemon
@@ -392,6 +416,7 @@
             cobblemonCaptureXP
             cobbleTimCore
           ];
+
           modfiles = builtins.listToAttrs (builtins.map (mod: {
               name = "mods/" + mod.name; # behaves as a path too (:
               value = mod;
@@ -405,12 +430,13 @@
           // modfiles;
 
         # each attr produces a folder of the same name in `dataDir`
+        # WARNING!! Be careful not to create conflicting symlinks/files or else read-only file system errors will occur
         symlinks = {
           # The `linkFarmFromDrvs` function combines the list of derivations into a folder of all the realized derivation output contents
           # NOTE: Not using anymore due to some mods (i.e. lucky perms) want to write in the mods/ dir smh...
-          mods = pkgs.linkFarmFromDrvs "mods" [
-            # ...
-          ];
+          #mods = pkgs.linkFarmFromDrvs "mods" [
+          #  # ...
+          #];
         };
       };
     };
