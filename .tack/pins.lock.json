@@ -75,12 +75,12 @@
     "type": "github",
     "owner": "mewoocat",
     "repo": "LeafShell",
-    "rev": "f0dee87861f02bf30c0bdb2ad9704aeb6ca83a35",
-    "narHash": "sha256-cxO2cvZqCvCoOhx7T7hCZx4KTgGQkyuBvIA5926nzKs=",
-    "lastModified": 1796966843,
+    "rev": "fe040838e56341516657a34043800b25dc5a54a4",
+    "narHash": "sha256-F07L79JukPpJuMwGBXCcnm7sDKddFbkLTSYiVsPi73k=",
+    "lastModified": 1797878979,
     "archive": {
-      "hash": "sha256-XmPTQaKYEWiCneTjMw/esmx6go7IYOTImn4dtKcMnz4=",
-      "outHash": "sha256-lQbvIKlzoJ6fh4in2CJ7kWu76GlF5B8gwZI0uXo3YFY="
+      "hash": "sha256-BvzXINIfOCLEuCEVfe5eebqPwb70a32C/1VVakwyoRA=",
+      "outHash": "sha256-cUA9btxfWfFZiy1mKKAdTuUcXkP0kMcpbbvFBY7TTYw="
     },
     "public": true
   },
