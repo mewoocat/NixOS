@@ -94,3 +94,6 @@ url = "gh:niri-wm/niri"
 [inputs.leaf]
 url = "gh:mewoocat/LeafShell"
 type = "fetch"
+
+[inputs.luciole]
+url = "gh:noctalia-dev/luciole"

@@ -10,7 +10,12 @@
 
   imports = [
     ./programs
+    inputs.luciole.nixosModules.default
   ];
+
+  # File manager
+  programs.luciole.enable = true;
+  services.gvfs.enable = true; # For network file browsing
 
   nixpkgs.config.allowUnfree = true;
   nixpkgs.config.allowUnfreePredicate = true;

@@ -28,6 +28,10 @@
     };
   };
 
+  environment.systemPackages = with pkgs; [
+    dix # Used for diffing with nh when remotely building on this machine
+  ];
+
   networking.hostId = "dddb96d2";
   networking.hostName = "redwood"; # Define your hostname.
 

@@ -7,6 +7,7 @@
     "helium": "github:schembriaiden/helium-browser-nix-flake",
     "hjem": "github:feel-co/hjem",
     "leaf": "github:mewoocat/LeafShell",
+    "luciole": "github:noctalia-dev/luciole",
     "matugen": "github:InioX/matugen",
     "nh": "github:nix-community/nh",
     "niri": "github:niri-wm/niri",
@@ -18,7 +19,7 @@
     "qml-niri": "github:imiric/qml-niri",
     "qtengine": "github:kossLAN/qtengine",
     "quickshell": "github:quickshell-mirror/quickshell",
-    "secrets": "git+ssh://git@github.com/mewoocat/secrets?ref=main",
+    "secrets": "git+https://github.com/mewoocat/secrets?ref=main",
     "tack": "github:manic-systems/tack"
   },
   "Jovian-NixOS": {
@@ -82,6 +83,15 @@
       "hash": "sha256-BvzXINIfOCLEuCEVfe5eebqPwb70a32C/1VVakwyoRA=",
       "outHash": "sha256-cUA9btxfWfFZiy1mKKAdTuUcXkP0kMcpbbvFBY7TTYw="
     },
+    "public": true
+  },
+  "luciole": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "luciole",
+    "rev": "189bbed63c163d1bd0071fe9e38699856abacaff",
+    "narHash": "sha256-2YLWC0wnod7TZptJlMW1PfeODTkuIGgvnfRagZtwYTc=",
+    "lastModified": 1797738567,
     "public": true
   },
   "matugen": {
@@ -176,11 +186,11 @@
   },
   "secrets": {
     "type": "git",
-    "url": "ssh://git@github.com/mewoocat/secrets",
+    "url": "https://github.com/mewoocat/secrets",
     "ref": "refs/heads/main",
-    "rev": "d7b80874d304c6a0ea3d9e4b816f67429a4488ac",
-    "narHash": "sha256-iaB6MjLNRewu2WKEPY0hyeyJJWpMQLc9p/HwOUsByI4=",
-    "lastModified": 1793668141
+    "rev": "37fe9700779d8cf6b4c7d1f8eea2d20d5df4ce9b",
+    "narHash": "sha256-LNIb2+yGWjV2LL41D3Ogn9I02cUbE0x9KGuNMhCx/eU=",
+    "lastModified": 1797888887
   },
   "tack": {
     "type": "github",
