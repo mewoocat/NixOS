@@ -15,14 +15,12 @@
   nixpkgs.config.allowUnfree = true;
   nixpkgs.config.allowUnfreePredicate = true;
 
-  # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.eXia = {
     isNormalUser = true;
     extraGroups = [
       "wheel" # Enable sudo for the user
       "video"
       "networkmanager"
-      "vboxusers"
       "cdrom"
       "dialout" # Allows user to access serial devices, used for flashgbx
     ];
