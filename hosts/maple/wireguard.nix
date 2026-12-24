@@ -7,6 +7,8 @@
     wireguard-maple.file = inputs.secrets + "/wireguard-maple.age";
   };
 
+  boot.kernel.sysctl."net.ipv4.ip_forward" = "1"; # Act like a router and forward packets
+
   # Setup in a hub and spoke topology
   networking = {
     firewall = {

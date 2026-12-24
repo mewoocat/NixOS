@@ -16,6 +16,7 @@
 
   #programs.noisetorch.enable = true;
   programs.gnome-disks.enable = true; # Drive management
+  programs.steam.enable = true;
 
   users.users.eXia.packages = with pkgs; [
     # GUI Applications

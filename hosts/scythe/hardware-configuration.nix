@@ -26,7 +26,6 @@
     "thunderbolt.d3cold=0" # Fix for unstable thunderbolt connection
     "pcie_port_pm=off"
     "pcie_aspm.policy=performance"
-
   ];
 
   #boot.kernelPackages = pkgs.linuxPackages_6_17;
@@ -69,10 +68,10 @@
 
   # Undervolting
   #
-  # Note: that only enabling this service without any other options set 
+  # Note: that only enabling this service without any other options set
   #       will cause the service to fail to start.  Add an option to remedy this.
   #
-  # Note: There is a 2 min timeout before the undevolts are applied at boot. 
+  # Note: There is a 2 min timeout before the undevolts are applied at boot.
   #       This allows for a grace period to disable a configuration that results
   #       in a crash.
   #
@@ -84,5 +83,6 @@
     analogioOffset = -100;
     uncoreOffset = -100;
   };
-  
+
+  services.hardware.bolt.enable = true; # Thunderbolt
 }
