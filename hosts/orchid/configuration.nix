@@ -4,6 +4,10 @@
   ...
 }: {
   imports = [
+    # Reuseable Modules
+    inputs.hjem.outputs.nixosModules.default
+    (inputs.leaf + "/nixos-module")
+
     # Hardware
     ./hardware-configuration.nix
     ../../common/hardware/bluetooth.nix
@@ -24,6 +28,12 @@
     ../../common/general.nix
   ];
 
+  # Desktop environment
+  leaf-shell = {
+    enable = true;
+    user = "iris";
+  };
+
   # Set your time zone.
   #time.timeZone = null;
   services.automatic-timezoned.enable = true;
@@ -32,9 +42,9 @@
   nixpkgs.config.allowUnfreePredicate = true;
 
   # Plasma mode
-  services.desktopManager.plasma6.enable = true;
-  services.displayManager.sddm.enable = true;
-  services.displayManager.sddm.wayland.enable = true;
+  #services.desktopManager.plasma6.enable = true;
+  #services.displayManager.sddm.enable = true;
+  #services.displayManager.sddm.wayland.enable = true;
 
   # Steam OS mode
   /*
