@@ -13,7 +13,7 @@
       #clobber = true;
       text = ''
         Host orchid
-          HostName 192.168.0.103
+          HostName 192.168.0.111
           User eXia
           #IdentityFile /run/media/eXia/starfish.private/ssh/orchid
           IdentityFile ~/.ssh/maple-yubikey-pgp.pub
