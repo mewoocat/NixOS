@@ -11,26 +11,25 @@ let
   };
 
   # System builder function
-  makeNixosSystem = configPath: options:
+  makeNixosSystem = configPath:
     nixosSystem {
       modules = [configPath];
       specialArgs = {
         inherit inputs; # Flake inputs attrbute sets
-        inherit options;
+        # Other args for modules can be added here
       };
     };
 in {
   # For dev purposes
   inherit inputs;
 
-  scythe = makeNixosSystem ./hosts/scythe/configuration.nix {
-    isDesktop = true;
-  };
+  scythe = makeNixosSystem ./hosts/scythe/configuration.nix;
   obsidian = makeNixosSystem ./hosts/obsidian/configuration.nix;
   maple = makeNixosSystem ./hosts/maple/configuration.nix;
   chrysanthemum = makeNixosSystem ./hosts/chrysanthemum/configuration.nix;
   orchid = makeNixosSystem ./hosts/orchid/configuration.nix;
   redwood = makeNixosSystem ./hosts/redwood/configuration.nix;
+  kopaka = makeNixosSystem ./hosts/kopaka/configuration.nix;
 
   iso-system = makeNixosSystem ./utilities/iso-generation/config.nix;
 }

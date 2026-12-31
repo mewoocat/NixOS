@@ -97,3 +97,6 @@ type = "fetch"
 
 [inputs.luciole]
 url = "gh:noctalia-dev/luciole"
+
+[inputs.nixos-hardware]
+url = "gh:NixOS/nixos-hardware"
