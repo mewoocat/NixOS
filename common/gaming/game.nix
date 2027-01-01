@@ -21,15 +21,13 @@
 
   programs.cdemu.enable = true; # For emulating CD-Roms
   programs.gamemode.enable = true; # Optimise system performance on demand
-  programs.gamescope.enable = true;
 
   services.udev.packages = with pkgs; [
     #dolphin # Needed for controllers to work? Doesn't seem fix the issue
   ];
 
   # TODO: ideally make this per user
-  environment.systemPackages = with pkgs; [ 
-
+  environment.systemPackages = with pkgs; [
     # Utilities
     #gamescope
     protontricks # Causes build error if installed in steam.extraPackages

@@ -12,6 +12,7 @@ let
       modules = [configPath];
       specialArgs = {
         inherit inputs; # Flake inputs attrbute sets
+        # Other args for modules can be added here
       };
     };
 in {
@@ -24,6 +25,7 @@ in {
   chrysanthemum = makeNixosSystem ./hosts/chrysanthemum/configuration.nix;
   orchid = makeNixosSystem ./hosts/orchid/configuration.nix;
   redwood = makeNixosSystem ./hosts/redwood/configuration.nix;
+  kopaka = makeNixosSystem ./hosts/kopaka/configuration.nix;
 
   iso-system = makeNixosSystem ./utilities/iso-generation/config.nix;
 }

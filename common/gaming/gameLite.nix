@@ -16,6 +16,8 @@
     ];
   };
 
+  programs.gamescope.enable = true;
+
   # Enable SteamOS like experience
   # This host doesn't support vulken (i5-2435M)
   # gamescope fails to launch with "[gamescope] [Error] vulkan: physical device doesn't support VK_EXT_physical_device_drm"
@@ -36,5 +38,4 @@
   # Unstable
   hardware.graphics.enable = true;
   hardware.graphics.enable32Bit = true;
-
 }

@@ -13,6 +13,7 @@
     "niri": "github:niri-wm/niri",
     "nix-gaming": "github:fufexan/nix-gaming",
     "nix-minecraft": "github:Infinidoge/nix-minecraft",
+    "nixos-hardware": "github:NixOS/nixos-hardware",
     "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
     "nvim-nvf": "github:mewoocat/nvim-nvf",
     "qetris": "github:mewoocat/Qetris",
@@ -138,6 +139,15 @@
     "rev": "26a7739286a8400cd13c03fa63f653687ca2fe76",
     "narHash": "sha256-FDkQURy7vi9eIhEmqKWMk6GYWkdTQb75q+ONZs3I7pc=",
     "lastModified": 1798348807,
+    "public": true
+  },
+  "nixos-hardware": {
+    "type": "github",
+    "owner": "NixOS",
+    "repo": "nixos-hardware",
+    "rev": "d53962be76d4a0852b24401eb6c65904cfb3b7fb",
+    "narHash": "sha256-NdaCwYweILoRB5oQ0moIzKQt8jEG8iz5RITKekndzqk=",
+    "lastModified": 1798530607,
     "public": true
   },
   "nixpkgs": {
