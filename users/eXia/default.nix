@@ -39,7 +39,7 @@
       #cmakeMinimal
       #bottom
       #ascii-image-converter
-      #blueman
+      blueman
       #zoxide
       #openvpn
       #linux-wifi-hotspot
