@@ -205,9 +205,9 @@
     "type": "git",
     "url": "https://github.com/mewoocat/secrets",
     "ref": "refs/heads/main",
-    "rev": "37fe9700779d8cf6b4c7d1f8eea2d20d5df4ce9b",
-    "narHash": "sha256-LNIb2+yGWjV2LL41D3Ogn9I02cUbE0x9KGuNMhCx/eU=",
-    "lastModified": 1797888887
+    "rev": "44c0525fc2833b6a0cfe8d225faaa5c7098a7f10",
+    "narHash": "sha256-M82Sofgkd7QPUhhElX1PN2g+qF5JpDemI0kPLtndgww=",
+    "lastModified": 1798826992
   },
   "tack": {
     "type": "github",

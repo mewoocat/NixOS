@@ -273,6 +273,7 @@
           sha256 = "sha256-ZMBNsdl1fFLSzIBc3CQmiNuMPYN6F1AFk8UJW2Zng7M=";
         };
         # WARNING: Bug with trainer battles https://github.com/gitoido-mc/rad-gyms/issues/150
+        # Fix: Add this zip to world/datapacks/ directory on server https://cdn.discordapp.com/attachments/1562643238786043974/1562645019137937408/dojo_loot_fix_v2.zip?ex=6b390155&is=6b37afd5&hm=2394a3665f58b955dec6b6f65376839e320936ac319721e15a2a45c91e70a528&
         cobblemonLegendaryMonuments-8_2 = pkgs.fetchurl {
           url = "https://cdn.modrinth.com/data/m6RyHSbV/versions/dcZ53MPy/legendarymonuments-fabric-1.21.1-8.2-Keep-Fighting.jar";
           sha256 = "sha256-agrwkyGWTbaiQGYxhR8ybZnAPcQZd55w7z972DTsYpY=";
@@ -403,8 +404,8 @@
             cobblemonPokeNav
             cobblemonBattleMusic
             cobblemonIntros
-            cobblemonLegendaryMonuments-8_1
-            #cobblemonLegendaryMonuments-8_2
+            #cobblemonLegendaryMonuments-8_1
+            cobblemonLegendaryMonuments-8_2
             accessories
             chipped
             resourcefulLib
