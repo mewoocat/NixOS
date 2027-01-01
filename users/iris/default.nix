@@ -27,6 +27,7 @@
       xrdp
       #globalprotect-openconnect
       onlyoffice-desktopeditors
+      foot
 
       #inputs.GlobalProtect-openconnect.packages.x86_64-linux.default
     ];

@@ -36,8 +36,7 @@ layout {
   }
 
   tab name="ssh" {
-    pane command="ssh" {
-      args "redwood"
+    pane {
     }
   }
  

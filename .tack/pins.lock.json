@@ -78,12 +78,12 @@
     "type": "github",
     "owner": "mewoocat",
     "repo": "LeafShell",
-    "rev": "e202f42d84ae35b8824b8acac73a9b2bd0bd918d",
-    "narHash": "sha256-m/jNtvAlgy+vndHfzNfsv2eOm13v+Pt4alloGKyA424=",
-    "lastModified": 1798519486,
+    "rev": "07bf9394c9a162fe0b9e1198b5f214222a0a88e7",
+    "narHash": "sha256-fIDleccd5y8nQDPo5FmNnfu1DjOxNkoXvRLjedYGdd8=",
+    "lastModified": 1798651681,
     "archive": {
-      "hash": "sha256-HZNH0N5FlD71K0nwitiZwGlZOF4J5g1WCUvojZW2ix8=",
-      "outHash": "sha256-53nJoFQE8Qgd2/roP39ZNzW3n/GrJbOM2tu6aIM1hEE="
+      "hash": "sha256-Ezkg60l/QhiGwJ7bRFuQkqPW9d88q5uazhJfqONaCQg=",
+      "outHash": "sha256-ZdvFuVgmBjkBpcpOwEXk0hujZWeGw3YNPGkOsw22yk0="
     },
     "public": true
   },
@@ -144,9 +144,9 @@
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "08188e72276848880a783b2a36619fe3766f3173",
-    "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
-    "lastModified": 1798271609,
+    "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
+    "narHash": "sha256-cFFBlN1oB3vUYCTO5xXnLITRXejvLt/Nu7qx63hJFRs=",
+    "lastModified": 1798585937,
     "public": true
   },
   "nvim-nvf": {
